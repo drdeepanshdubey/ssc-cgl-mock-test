@@ -1,9 +1,10 @@
-# SSC CGL General Awareness CBT Mock
+# SSC CGL and Steno GK CBT Mocks
 
-Unofficial practice mock (CBT layout, +3 / −1) built from Parmar SSC lectures and PDFs. **1756 questions**, 7 sections: History, Geography, Polity, Economics, Static GK, Current Affairs, Science & Tech.
+Unofficial practice mocks (CBT layout, +3 / −1) built from Parmar SSC lectures and PDFs. Two separate apps, each with its own question bank, history and scores:
 
-- Full mock (100 Q, 60 min), mini mock (25 Q), subject-wise sets of 50, practice mode, wrong-answer revision, history with sync code.
-- Questions whose key is not confirmed by the source are tagged "Key unverified"; questions with reconstructed options are tagged too.
-- Single-file app (`index.html`), PWA, results saved in browser and in Supabase.
+- **CGL**: `/` (1,756 questions)
+- **Steno**: `/steno/` (1,027 questions)
+
+Sections in each: History, Geography, Polity, Economics, Static GK, Current Affairs, Science & Tech. Questions with an unconfirmed key are tagged "Key unverified"; reconstructed options are tagged too.
 
 Not affiliated with SSC.

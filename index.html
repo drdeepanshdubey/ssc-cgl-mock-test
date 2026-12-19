@@ -21,7 +21,7 @@ table{border-collapse:collapse;width:100%;font-size:.9rem}td,th{border-bottom:1p
 .opt{display:flex;gap:8px;padding:6px;border:1px solid var(--line);border-radius:6px;margin:5px 0}.opt.right{border-color:#2e7d32;background:#e7f6e9}.opt.wrong{border-color:#c62828;background:#fdecec}
 .fb{padding:8px 12px;border-radius:6px;margin:8px 0;font-weight:bold}.fb.ok{background:#e7f6e9;color:#1e6b28}.fb.bad{background:#fdecec;color:#c62828}.fb.none{background:#eee;color:#555}
 body.cbt{background:#fff}body.cbt #app{max-width:1060px;padding:0 0 110px}
-.hd{background:#2f4f6f;color:#fff;padding:8px 12px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.9rem}
+.hd{background:#6b1b3a;color:#fff;padding:8px 12px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.9rem}
 .sec{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px solid #ccc;padding:6px 10px;position:sticky;top:0;background:#fff;z-index:3}
 .tab{background:var(--acc);color:#fff;padding:6px 10px;border-radius:3px;font-size:.88rem}
 .wrap{display:grid;grid-template-columns:1fr;gap:10px}@media(min-width:800px){.wrap{grid-template-columns:270px 1fr}}
@@ -141,7 +141,7 @@ function examIntro(n,min,label){
     <li><b>Save &amp; Next</b>: aage badhne ke liye. <b>Mark for Review &amp; Next</b>: baad mein dekhne ke liye.</li>
     <li>Marked question mein answer chuna hai to wo count hoga.</li>
     <li>Jis question par <b>Key unverified</b> ya <b>Options partly reconstructed</b> likha hai, uski answer key source mein pakki nahi hai; result mein tag dikhega.</li></ol>
-    <div class="m">Note: asli CGL Tier 1 mein General Awareness ke 25 Q hote hain. Ye sirf GK question bank ka practice hai. Asli exam ka marking scheme alag ho sakta hai, official notification dekhna.</div>`,'card'));
+    <div class="m">Note: ye sirf GK question bank ka practice hai. Asli exam ka pattern aur marking scheme alag ho sakta hai, official notification dekhna.</div>`,'card'));
   const r=el('','row');
   r.append(btn('‹ Back',home),btn('I am ready to begin',()=>{begin('CGL '+label,shuf(ALL).slice(0,n),'cgl',min,false)},'pri'));
   app.append(r);window.scrollTo(0,0);
